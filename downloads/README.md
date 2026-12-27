@@ -6,6 +6,6 @@ GitHub blocks single files larger than `100 MB` inside a Git repository, so all 
 - `Zypdeck_Setup.exe` (~86.6 MB)
 
 Latest release:
-https://github.com/VellaWorks/VELLAWORKS/releases/latest
+https://github.com/VellaWorks/vellaworks.github.io/releases/latest
 
 `textify.html`, `vayan.html`, and `zypdeck.html` automatically download from `/releases/latest/download/...`.

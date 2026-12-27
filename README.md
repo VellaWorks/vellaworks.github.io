@@ -1,10 +1,10 @@
 # VellaWorks Website — GitHub Pages Ready
 
-Official website for **VellaWorks Studio** (`https://vellaworks.github.io/VELLAWORKS/`).
+Official website for **VellaWorks Studio** (`https://vellaworks.github.io/`).
 
 ## Live Launch Checklist (3 Simple Steps)
 1. **Upload Installers to GitHub Releases (required — EXEs are >100 MB):**
-   - Open https://github.com/VellaWorks/VELLAWORKS/releases/new
+   - Open https://github.com/VellaWorks/vellaworks.github.io/releases/new
    - Create tag `v1.0.0` (title: `VellaWorks Releases v1.0.0`)
    - Drag & drop `downloads/VAYAN_Setup.exe` (322.1 MB) and `downloads/TEXTIFY_Setup.exe` (186.4 MB)
    - Click **Publish release** — both download buttons on `vayan.html` and `textify.html` go live immediately via `/releases/latest/download/...`!
